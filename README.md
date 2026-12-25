@@ -1,15 +1,3 @@
-WILLOW-OS/
-├── boot/
-├── kernel/
-├── drivers/
-├── graphics/
-├── desktop/
-├── applications/
-├── docs/
-├── tools/
-├── README.md
-├── LICENSE
-└── Makefile
 
 
 
